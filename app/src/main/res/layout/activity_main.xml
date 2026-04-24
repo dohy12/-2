@@ -1,0 +1,57 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:fitsSystemWindows="true"
+    android:background="#F7F7F7">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="국사 암기 퀴즈"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <Spinner
+        android:id="@+id/spinnerEra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnStartOx"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="OX 퀴즈 시작"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnStartBlank"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="블랭크 퀴즈 시작"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnStartRandom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="전체 랜덤 퀴즈"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnManageQuiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="문제 관리"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnImportCsv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CSV 자료 추가" />
+</LinearLayout>
